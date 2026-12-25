@@ -1,16 +1,24 @@
 {
   "name": "portfolio-contact-api",
   "version": "1.0.0",
-  "description": "",
+  "description": "Full Stack Web Developer Portfolio with Contact API",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
     "dev": "node --watch server.js"
   },
-  "keywords": [],
+  "keywords": [
+    "portfolio",
+    "web-development",
+    "nodejs",
+    "express"
+  ],
   "author": "",
   "license": "ISC",
   "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
   "dependencies": {
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
